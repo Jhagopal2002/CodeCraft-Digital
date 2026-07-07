@@ -28,6 +28,7 @@ CodeCraft Digital is a simple, fast and responsive business website built using 
 ## 🛠️ Technologies Used
 
 - HTML5
+- CSS3
 - Git
 - GitHub
 - GitHub Pages
